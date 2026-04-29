@@ -2,7 +2,7 @@
 This repository contains my submission for the Backend Engineering Intern case study.
 
 ## Submission Link
-Google Doc: https://docs.google.com/document/d/1PXWJUfN0s1Payw_LSayTNwUCQGPBFKikaSoHgrOUY1U/edit?usp=sharing
+Google Doc: [View Submission](https://docs.google.com/document/d/1PXWJUfN0s1Payw_LSayTNwUCQGPBFKikaSoHgrOUY1U/edit?usp=sharing)
 
 (Access: Anyone with the link can view)
 
